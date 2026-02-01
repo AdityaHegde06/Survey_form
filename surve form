@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+   
+  <body>
+     <h1 id="title">
+      Cricket Feedback Survey Form</h1>
+  <p id="description">
+  Help us understand your training preferences and goals by filling out this short survey</p>
+
+
+  <form id ="survey-form">
+    <label id="name-label"  for="name">Full Name</label>
+    <input name="name" id="name" type="text" placeholder="Enter the full-Name"
+    required >
+    <br><br>
+
+    <label id="email-label" for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+  <br><br>
+
+<label id="number-label" for="number">Age</label>
+    <input type="number" id="number" name="Age" placeholder="Enter"
+required  min="50" max="60">
+<br><br>
+
+ <!--Dropdown for the skills-->
+<label for= "dropdown">Role</label>
+<select id="dropdown" name= "role">
+  <option value="batsmen">Batsmen</option>
+  <option value="bowler">Bowler</option>
+   <option value="All-Rounder">All-Rounder</option>
+</select> <br></br>
+
+ <!--Checkbox for the skills-->
+<p>Training Level</p>
+<input type="radio" name="role"  id="role"  name=" level"  value="begineer">Begineer</br>
+<input type="radio"  name="role"  id="role"  name=" level"  value="intermediate">Intermidiate</br>
+<input type="radio" name="role"   id="role"  name=" level"  value="hard">Hard</br>
+
+ <!--Checkbox for the skills improvement-->
+<p>What skill tou want to improve</p>
+<input type="checkbox"   value="Batting">Batting</br>
+<input type="checkbox"   value="Bowling">Bowling</br>
+<input type ="checkbox"  value="Fielding">Fielding</br>
+<input type ="checkbox"  value="Fitness">Fitness</br></br>
+
+ <!-- Comments-->
+<p>Addititonal comment</p>
+<textarea
+name="comments"
+placeholder="Share your training goals or suggestions..."
+rows="4"
+column="40"></textarea><br></br>
+
+ <!-- Submit Button -->
+
+ <button id="submit" type="id">Submit</button>
+
+
+</form>
+</body>
+</html>
+
+** end of index.html **
+
+
